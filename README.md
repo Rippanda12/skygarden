@@ -24,9 +24,9 @@ Data is stored in `config/skygarden/` and `config/skygarden.json`. Files from th
 Java 25. `./gradlew build` → `build/libs/skygarden-<version>+26.2.jar`. Tests use the natives for `ortools_dev_platform` in `gradle.properties`.
 
 ## Requirements
-- Fabric API
-- [OR-Tools library mod](`ortools`, 9.15.6755 or newer): the solver's Java API and native libraries for macOS, Linux and Windows. SkyGarden itself bundles none of it.
-- Optional: Mod Menu, EMI, SkyEMI.
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- [OR-Tools library mod](https://github.com/Rippanda12/ortools/releases) (`ortools` 9.15.6755 or newer; pick the jar for your platform): the solver's Java API and native libraries for macOS, Linux and Windows. SkyGarden itself bundles none of it.
+- Optional: [Mod Menu](https://modrinth.com/mod/modmenu), [PF-EMI](https://modrinth.com/mod/pf-emi), [SkyEMI](https://github.com/Rippanda12/skyemi).
 
 ## Credits
 The greenhouse solver is ported from SkyShards-Solver (AGPL-3.0); its data files are in `assets/skygarden/solver`. Not affiliated with Hypixel.
