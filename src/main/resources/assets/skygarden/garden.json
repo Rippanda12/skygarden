@@ -1,0 +1,1659 @@
+{
+ "format": 1,
+ "icons": {
+  "FIRE": {
+   "label": "Fire",
+   "item": "minecraft:fire_charge"
+  }
+ },
+ "buffs": {
+  "BONUS_DROPS": {
+   "label": "Bonus Drops",
+   "text": "Harvested items additionally roll from an extra loot pool.",
+   "harmful": false
+  },
+  "EFFECT_SPREAD": {
+   "label": "Effect Spread",
+   "text": "Spreads other buffs and debuffs on the current crop to adjacent crops.",
+   "harmful": false
+  },
+  "HARVEST_BOOST": {
+   "label": "Harvest Boost",
+   "text": "Increases Yield by +20%",
+   "harmful": false
+  },
+  "HARVEST_LOSS": {
+   "label": "Harvest Loss",
+   "text": "Decreases Yield by -20%",
+   "harmful": true
+  },
+  "IMMUNITY": {
+   "label": "Immunity",
+   "text": "Provides Immunity to negative effects.",
+   "harmful": false
+  },
+  "IMPROVED_HARVEST_BOOST": {
+   "label": "Improved Harvest Boost",
+   "text": "Increases Yield by +30%",
+   "harmful": false
+  },
+  "IMPROVED_WATER_RETAIN": {
+   "label": "Improved Water Retain",
+   "text": "Retains watering status of adjacent crops by +100%",
+   "harmful": false
+  },
+  "IMPROVED_XP_BOOST": {
+   "label": "Improved XP Boost",
+   "text": "Increases Farming XP of adjacent crops by +30%",
+   "harmful": false
+  },
+  "WATER_DRAIN": {
+   "label": "Water Drain",
+   "text": "Reduces watering status of nearby crops by -30%",
+   "harmful": true
+  },
+  "WATER_RETAIN": {
+   "label": "Water Retain",
+   "text": "Retains watering status of adjacent crops by +50%",
+   "harmful": false
+  },
+  "XP_BOOST": {
+   "label": "XP Boost",
+   "text": "Increases Farming XP of adjacent crops by +20%",
+   "harmful": false
+  },
+  "XP_LOSS": {
+   "label": "XP Loss",
+   "text": "Reduces Farming XP of adjacent crops by -20%",
+   "harmful": true
+  }
+ },
+ "crops": [
+  {
+   "id": "ALL_IN_ALOE",
+   "label": "All-in Aloe",
+   "tier": "legendary",
+   "soil": [
+    "sand"
+   ],
+   "water": false,
+   "growthStages": 27,
+   "price": 4600000,
+   "copper": 2300,
+   "needs": [
+    {
+     "crop": "MAGIC_JELLYBEAN",
+     "n": 6
+    },
+    {
+     "crop": "PLANTBOY_ADVANCE",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "HARVEST_BOOST"
+   ],
+   "plot": {
+    "map": [
+     "AABB",
+     "AXBB",
+     "AAA-"
+    ],
+    "key": {
+     "A": "MAGIC_JELLYBEAN",
+     "B": "PLANTBOY_ADVANCE"
+    }
+   },
+   "notes": "Gives more All-in Aloe Fragments the longer it grows, but has an increasing chance to reset every time it grows"
+  },
+  {
+   "id": "ASHWREATH",
+   "label": "Ashwreath",
+   "tier": "common",
+   "soil": [
+    "soul sand"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "NETHER_STALK",
+     "n": 2
+    },
+    {
+     "crop": "FIRE",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "IMPROVED_HARVEST_BOOST",
+    "XP_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "-A-",
+     "AXB",
+     "-B-"
+    ],
+    "key": {
+     "A": "NETHER_STALK",
+     "B": "FIRE"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "BLASTBERRY",
+   "label": "Blastberry",
+   "tier": "rare",
+   "soil": [
+    "sand"
+   ],
+   "water": true,
+   "growthStages": 6,
+   "price": 240000,
+   "copper": 120,
+   "needs": [
+    {
+     "crop": "CHOCOBERRY",
+     "n": 5
+    },
+    {
+     "crop": "ASHWREATH",
+     "n": 3
+    }
+   ],
+   "buffs": [
+    "IMMUNITY",
+    "IMPROVED_HARVEST_BOOST",
+    "XP_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "AAB",
+     "AXA",
+     "BAB"
+    ],
+    "key": {
+     "A": "CHOCOBERRY",
+     "B": "ASHWREATH"
+    }
+   },
+   "notes": "Explodes when harvested and destroys adjacent mutations and crops."
+  },
+  {
+   "id": "CHEESEBITE",
+   "label": "Cheesebite",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 10,
+   "price": 80000,
+   "copper": 80,
+   "needs": [
+    {
+     "crop": "CREAMBLOOM",
+     "n": 4
+    },
+    {
+     "crop": "FERMENTO",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "IMPROVED_WATER_RETAIN",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "FERMENTO",
+     "B": "CREAMBLOOM"
+    }
+   },
+   "notes": "A rat appears every 4 growth stages; kill it or the crop will stop growing."
+  },
+  {
+   "id": "CHLORONITE",
+   "label": "Chloronite",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 10,
+   "price": 40000,
+   "copper": 20,
+   "needs": [
+    {
+     "crop": "COALROOT",
+     "n": 6
+    },
+    {
+     "crop": "THORNSHADE",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "AAA",
+     "AXA",
+     "BAB"
+    ],
+    "key": {
+     "A": "COALROOT",
+     "B": "THORNSHADE"
+    }
+   },
+   "notes": "Requires a pickaxe with Breaking Power 1 or higher to be harvested"
+  },
+  {
+   "id": "CHOCOBERRY",
+   "label": "Chocoberry",
+   "tier": "uncommon",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 6,
+   "price": 60000,
+   "copper": 30,
+   "needs": [
+    {
+     "crop": "CHOCONUT",
+     "n": 6
+    },
+    {
+     "crop": "GLOOMGOURD",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "WATER_RETAIN"
+   ],
+   "plot": {
+    "map": [
+     "AAA",
+     "AXA",
+     "BAB"
+    ],
+    "key": {
+     "A": "CHOCONUT",
+     "B": "GLOOMGOURD"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "CHOCONUT",
+   "label": "Choconut",
+   "tier": "common",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "INK_SACK-3",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "AX"
+    ],
+    "key": {
+     "A": "INK_SACK-3"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "CHORUS_FRUIT",
+   "label": "Chorus Fruit",
+   "tier": "epic",
+   "soil": [
+    "end stone"
+   ],
+   "water": false,
+   "growthStages": 12,
+   "price": 600000,
+   "copper": 300,
+   "needs": [
+    {
+     "crop": "CHLORONITE",
+     "n": 5
+    },
+    {
+     "crop": "MAGIC_JELLYBEAN",
+     "n": 3
+    }
+   ],
+   "buffs": [
+    "IMPROVED_XP_BOOST",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "AAB",
+     "AXA",
+     "BAB"
+    ],
+    "key": {
+     "A": "CHLORONITE",
+     "B": "MAGIC_JELLYBEAN"
+    }
+   },
+   "notes": "Teleports around the plot as it grows"
+  },
+  {
+   "id": "CINDERSHADE",
+   "label": "Cindershade",
+   "tier": "uncommon",
+   "soil": [
+    "soul sand"
+   ],
+   "water": false,
+   "growthStages": 8,
+   "price": 80000,
+   "copper": 40,
+   "needs": [
+    {
+     "crop": "ASHWREATH",
+     "n": 4
+    },
+    {
+     "crop": "WITHERBLOOM",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD",
+    "IMPROVED_HARVEST_BOOST",
+    "XP_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "WITHERBLOOM",
+     "B": "ASHWREATH"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "COALROOT",
+   "label": "Coalroot",
+   "tier": "uncommon",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 8,
+   "price": 80000,
+   "copper": 40,
+   "needs": [
+    {
+     "crop": "SCOURROOT",
+     "n": 3
+    },
+    {
+     "crop": "ASHWREATH",
+     "n": 5
+    }
+   ],
+   "buffs": [
+    "XP_BOOST"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "AAA"
+    ],
+    "key": {
+     "A": "ASHWREATH",
+     "B": "SCOURROOT"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "CREAMBLOOM",
+   "label": "Creambloom",
+   "tier": "uncommon",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 6,
+   "price": 60000,
+   "copper": 30,
+   "needs": [
+    {
+     "crop": "CHOCONUT",
+     "n": 8
+    }
+   ],
+   "buffs": [
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "AAA",
+     "AXA",
+     "AAA"
+    ],
+    "key": {
+     "A": "CHOCONUT"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "DEVOURER",
+   "label": "Devourer",
+   "tier": "legendary",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 16,
+   "price": 10000000,
+   "copper": 5000,
+   "needs": [
+    {
+     "crop": "PUFFERCLOUD",
+     "n": 4
+    },
+    {
+     "crop": "ZOMBUD",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "BONUS_DROPS",
+    "IMPROVED_HARVEST_BOOST",
+    "WATER_DRAIN"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "ZOMBUD",
+     "B": "PUFFERCLOUD"
+    }
+   },
+   "notes": "Spreads roots and overtakes other plants on your garden while it grows"
+  },
+  {
+   "id": "DO_NOT_EAT_SHROOM",
+   "label": "Do-not-eat-shroom",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 8,
+   "price": 240000,
+   "copper": 120,
+   "needs": [
+    {
+     "crop": "VEILSHROOM",
+     "n": 4
+    },
+    {
+     "crop": "SCOURROOT",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "IMPROVED_HARVEST_BOOST",
+    "WATER_DRAIN"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "SCOURROOT",
+     "B": "VEILSHROOM"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "DUSKBLOOM",
+   "label": "Duskbloom",
+   "tier": "uncommon",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 8,
+   "price": 80000,
+   "copper": 40,
+   "needs": [
+    {
+     "crop": "MOONFLOWER",
+     "n": 2
+    },
+    {
+     "crop": "SHADEVINE",
+     "n": 2
+    },
+    {
+     "crop": "DOUBLE_PLANT",
+     "n": 2
+    },
+    {
+     "crop": "DUSTGRAIN",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXC",
+     "DCD"
+    ],
+    "key": {
+     "A": "DOUBLE_PLANT",
+     "B": "MOONFLOWER",
+     "C": "SHADEVINE",
+     "D": "DUSTGRAIN"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "DUSTGRAIN",
+   "label": "Dustgrain",
+   "tier": "common",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "SEEDS",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "HARVEST_BOOST"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "AX"
+    ],
+    "key": {
+     "A": "SEEDS"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "FLESHTRAP",
+   "label": "Fleshtrap",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 14,
+   "price": 360000,
+   "copper": 180,
+   "needs": [
+    {
+     "crop": "CINDERSHADE",
+     "n": 4
+    },
+    {
+     "crop": "LONELILY",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "LONELILY",
+     "B": "CINDERSHADE"
+    }
+   },
+   "notes": "Needs to be fed Raw Meat when hungry\nEnchanted Items give a bonus"
+  },
+  {
+   "id": "GLASSCORN",
+   "label": "Glasscorn",
+   "tier": "legendary",
+   "soil": [
+    "sand"
+   ],
+   "water": true,
+   "growthStages": 9,
+   "price": 4000000,
+   "copper": 2000,
+   "footprint": [
+    2,
+    2
+   ],
+   "needs": [
+    {
+     "crop": "STARTLEVINE",
+     "n": 6
+    },
+    {
+     "crop": "CHLORONITE",
+     "n": 6
+    }
+   ],
+   "buffs": [
+    "IMMUNITY",
+    "IMPROVED_WATER_RETAIN",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABBA",
+     "BXXB",
+     "BXXB",
+     "AAAA"
+    ],
+    "key": {
+     "A": "CHLORONITE",
+     "B": "STARTLEVINE"
+    }
+   },
+   "notes": "Must be harvested on stage 7 or 8 of growth, otherwise will reset to stage 1"
+  },
+  {
+   "id": "GLOOMGOURD",
+   "label": "Gloomgourd",
+   "tier": "common",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "PUMPKIN_SEEDS",
+     "n": 1
+    },
+    {
+     "crop": "MELON_SEEDS",
+     "n": 1
+    }
+   ],
+   "buffs": [
+    "WATER_RETAIN",
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "BX"
+    ],
+    "key": {
+     "A": "PUMPKIN_SEEDS",
+     "B": "MELON_SEEDS"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "GODSEED",
+   "label": "Godseed",
+   "tier": "legendary",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 40,
+   "price": 1000000,
+   "copper": 500,
+   "footprint": [
+    3,
+    3
+   ],
+   "needs": [
+    {
+     "crop": "SEEDS",
+     "n": 1
+    },
+    {
+     "crop": "CARROT",
+     "n": 1
+    },
+    {
+     "crop": "POTATO",
+     "n": 1
+    },
+    {
+     "crop": "PUMPKIN_SEEDS",
+     "n": 1
+    },
+    {
+     "crop": "MELON_SEEDS",
+     "n": 1
+    },
+    {
+     "crop": "RED_MUSHROOM",
+     "n": 1
+    },
+    {
+     "crop": "DOUBLE_PLANT",
+     "n": 1
+    },
+    {
+     "crop": "INK_SACK-3",
+     "n": 1
+    },
+    {
+     "crop": "CACTUS",
+     "n": 1
+    },
+    {
+     "crop": "SUGAR_CANE",
+     "n": 1
+    },
+    {
+     "crop": "NETHER_STALK",
+     "n": 1
+    },
+    {
+     "crop": "WILD_ROSE",
+     "n": 1
+    }
+   ],
+   "buffs": [
+    "IMPROVED_HARVEST_BOOST",
+    "IMPROVED_WATER_RETAIN",
+    "IMPROVED_XP_BOOST",
+    "IMMUNITY",
+    "BONUS_DROPS",
+    "EFFECT_SPREAD"
+   ],
+   "plot": {
+    "map": [
+     "-ABC-",
+     "DXXXE",
+     "FXXXG",
+     "HXXXI",
+     "-JKL-"
+    ],
+    "key": {
+     "A": "MELON_SEEDS",
+     "B": "SEEDS",
+     "C": "RED_MUSHROOM",
+     "D": "DOUBLE_PLANT",
+     "E": "INK_SACK-3",
+     "F": "CARROT",
+     "G": "POTATO",
+     "H": "CACTUS",
+     "I": "SUGAR_CANE",
+     "J": "NETHER_STALK",
+     "K": "PUMPKIN_SEEDS",
+     "L": "WILD_ROSE"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "JERRYFLOWER",
+   "label": "Jerryflower",
+   "tier": "legendary",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 10,
+   "price": 20000,
+   "copper": 10,
+   "needs": [
+    {
+     "crop": "FERTILIZED_JERRYSEED",
+     "n": 1
+    }
+   ],
+   "buffs": [],
+   "plot": {
+    "map": [
+     "X"
+    ],
+    "key": {}
+   },
+   "notes": "Obtain an Unfulfilled Jerryseed from the Jerry Visitor\nGive the Unfulfilled Jerryseed and a Mysterious Crop to Xalx in the Crystal Hollows to get an Unripe Jerryseed\nReforge the Unripe Jerryseed to Dirty and show it to Dirt Guy in the Dwarven Mines to get a Fertilized Jerryseed\nPlant the Fertilized Jerryseed in the Greenhouse and feed it 10x Move Jerrys when it reaches growth stage 5 to get a Jerryflower"
+  },
+  {
+   "id": "LONELILY",
+   "label": "Lonelily",
+   "tier": "common",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 50000,
+   "copper": 25,
+   "needs": [
+    {
+     "note": "0 adjacent crops"
+    }
+   ],
+   "buffs": [
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "X"
+    ],
+    "key": {}
+   },
+   "notes": "Appears randomly over time on empty farmland or dirt"
+  },
+  {
+   "id": "MAGIC_JELLYBEAN",
+   "label": "Magic Jellybean",
+   "tier": "rare",
+   "soil": [
+    "sand"
+   ],
+   "water": true,
+   "growthStages": 120,
+   "price": 160000,
+   "copper": 80,
+   "needs": [
+    {
+     "crop": "SUGAR_CANE",
+     "n": 5
+    },
+    {
+     "crop": "DUSKBLOOM",
+     "n": 3
+    }
+   ],
+   "buffs": [
+    "IMPROVED_XP_BOOST",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "AAB",
+     "AXA",
+     "BAB"
+    ],
+    "key": {
+     "A": "SUGAR_CANE",
+     "B": "DUSKBLOOM"
+    }
+   },
+   "notes": "This crop can reach a height of 9 blocks."
+  },
+  {
+   "id": "NOCTILUME",
+   "label": "Noctilume",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 4,
+   "price": 300000,
+   "copper": 150,
+   "footprint": [
+    2,
+    2
+   ],
+   "needs": [
+    {
+     "crop": "DUSKBLOOM",
+     "n": 6
+    },
+    {
+     "crop": "LONELILY",
+     "n": 6
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD",
+    "IMPROVED_WATER_RETAIN",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABBA",
+     "BXXB",
+     "BXXB",
+     "AAAA"
+    ],
+    "key": {
+     "A": "LONELILY",
+     "B": "DUSKBLOOM"
+    }
+   },
+   "notes": "Growth stages need alternating day and night"
+  },
+  {
+   "id": "PHANTOMLEAF",
+   "label": "Phantomleaf",
+   "tier": "legendary",
+   "soil": [
+    "soul sand"
+   ],
+   "water": false,
+   "growthStages": 15,
+   "price": 3000000,
+   "copper": 1500,
+   "needs": [
+    {
+     "crop": "CHORUS_FRUIT",
+     "n": 4
+    },
+    {
+     "crop": "SHELLFRUIT",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "XP_BOOST",
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "SHELLFRUIT",
+     "B": "CHORUS_FRUIT"
+    }
+   },
+   "notes": "When harvested, will hide disguised as another plant somewhere on your greenhouse. Must be found within 1 minute to successfully harvest."
+  },
+  {
+   "id": "PLANTBOY_ADVANCE",
+   "label": "PlantBoy Advance",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 12,
+   "price": 700000,
+   "copper": 350,
+   "footprint": [
+    2,
+    2
+   ],
+   "needs": [
+    {
+     "crop": "SNOOZLING",
+     "n": 6
+    },
+    {
+     "crop": "THUNDERLING",
+     "n": 6
+    }
+   ],
+   "buffs": [
+    "HARVEST_BOOST"
+   ],
+   "plot": {
+    "map": [
+     "AAA---",
+     "AAA---",
+     "AAAAAA",
+     "BXXAAA",
+     "BXXAAA",
+     "BBBB--"
+    ],
+    "key": {
+     "A": "SNOOZLING",
+     "B": "THUNDERLING"
+    }
+   },
+   "notes": "Requires you to obtain 8 apples in a game of snake in order to harvest it"
+  },
+  {
+   "id": "PUFFERCLOUD",
+   "label": "Puffercloud",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 14,
+   "price": 1000000,
+   "copper": 500,
+   "needs": [
+    {
+     "crop": "SNOOZLING",
+     "n": 2
+    },
+    {
+     "crop": "DO_NOT_EAT_SHROOM",
+     "n": 6
+    }
+   ],
+   "buffs": [
+    "IMPROVED_HARVEST_BOOST",
+    "WATER_DRAIN"
+   ],
+   "plot": {
+    "map": [
+     "AAA--",
+     "AXBBB",
+     "AABBB",
+     "--BBB"
+    ],
+    "key": {
+     "A": "DO_NOT_EAT_SHROOM",
+     "B": "SNOOZLING"
+    }
+   },
+   "notes": "Has a painful cloud of gas around it while it grows"
+  },
+  {
+   "id": "SCOURROOT",
+   "label": "Scourroot",
+   "tier": "common",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "POTATO",
+     "n": 1
+    },
+    {
+     "crop": "CARROT",
+     "n": 1
+    }
+   ],
+   "buffs": [
+    "XP_BOOST",
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "BX"
+    ],
+    "key": {
+     "A": "POTATO",
+     "B": "CARROT"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "SHADEVINE",
+   "label": "Shadevine",
+   "tier": "common",
+   "soil": [
+    "farmland",
+    "sand"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "CACTUS",
+     "n": 1
+    },
+    {
+     "crop": "SUGAR_CANE",
+     "n": 1
+    }
+   ],
+   "buffs": [
+    "IMPROVED_WATER_RETAIN",
+    "IMPROVED_XP_BOOST",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "BX"
+    ],
+    "key": {
+     "A": "CACTUS",
+     "B": "SUGAR_CANE"
+    }
+   },
+   "notes": "Drops nothing without additional yield boost"
+  },
+  {
+   "id": "SHELLFRUIT",
+   "label": "Shellfruit",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 500000,
+   "copper": 250,
+   "needs": [
+    {
+     "note": "Explode adjacent Turtlellini with a Blastberry",
+     "crops": [
+      "TURTLELLINI",
+      "BLASTBERRY"
+     ]
+    }
+   ],
+   "buffs": [
+    "WATER_RETAIN",
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "A",
+     "X"
+    ],
+    "key": {
+     "A": "BLASTBERRY"
+    }
+   },
+   "notes": "Plant Turtlellini around a Blastberry. Exploding the Blastberry (Left-Click) transforms all adjacent Turtlellini (up to 8) into Shellfruit."
+  },
+  {
+   "id": "SNOOZLING",
+   "label": "Snoozling",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 20,
+   "price": 600000,
+   "copper": 300,
+   "footprint": [
+    3,
+    3
+   ],
+   "needs": [
+    {
+     "crop": "CREAMBLOOM",
+     "n": 4
+    },
+    {
+     "crop": "DUSTGRAIN",
+     "n": 3
+    },
+    {
+     "crop": "WITHERBLOOM",
+     "n": 3
+    },
+    {
+     "crop": "DUSKBLOOM",
+     "n": 3
+    },
+    {
+     "crop": "THORNSHADE",
+     "n": 3
+    }
+   ],
+   "buffs": [
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "ABCBD",
+     "BXXXE",
+     "CXXXC",
+     "EXXXE",
+     "DACAD"
+    ],
+    "key": {
+     "A": "DUSKBLOOM",
+     "B": "DUSTGRAIN",
+     "C": "CREAMBLOOM",
+     "D": "THORNSHADE",
+     "E": "WITHERBLOOM"
+    }
+   },
+   "notes": "Every 5 stages, wake the Snoozling or it will stop growing."
+  },
+  {
+   "id": "SOGGYBUD",
+   "label": "Soggybud",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 10,
+   "price": 60000,
+   "copper": 30,
+   "needs": [
+    {
+     "crop": "MELON_SEEDS",
+     "n": 2
+    },
+    {
+     "crop": "GLOOMGOURD",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "WATER_RETAIN"
+   ],
+   "plot": {
+    "map": [
+     "-A-",
+     "AXB",
+     "-B-"
+    ],
+    "key": {
+     "A": "MELON_SEEDS",
+     "B": "GLOOMGOURD"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "STARTLEVINE",
+   "label": "Startlevine",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 12,
+   "price": 500000,
+   "copper": 250,
+   "needs": [
+    {
+     "crop": "BLASTBERRY",
+     "n": 4
+    },
+    {
+     "crop": "CHEESEBITE",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "IMPROVED_WATER_RETAIN",
+    "IMPROVED_XP_BOOST",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "CHEESEBITE",
+     "B": "BLASTBERRY"
+    }
+   },
+   "notes": "Wear Sorrow Armor in order to harvest it"
+  },
+  {
+   "id": "STOPLIGHT_PETAL",
+   "label": "Stoplight Petal",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 12,
+   "price": 4000000,
+   "copper": 2000,
+   "needs": [
+    {
+     "crop": "SNOOZLING",
+     "n": 4
+    },
+    {
+     "crop": "NOCTILUME",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD",
+    "IMPROVED_WATER_RETAIN",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "--AA--",
+     "AAAA--",
+     "AAXBBB",
+     "BBBBBB",
+     "BBBBBB",
+     "BBB---"
+    ],
+    "key": {
+     "A": "NOCTILUME",
+     "B": "SNOOZLING"
+    }
+   },
+   "notes": "Repeatedly punch to harvest while it says \"GO\""
+  },
+  {
+   "id": "THORNSHADE",
+   "label": "Thornshade",
+   "tier": "uncommon",
+   "soil": [
+    "farmland"
+   ],
+   "water": true,
+   "growthStages": 8,
+   "price": 80000,
+   "copper": 40,
+   "needs": [
+    {
+     "crop": "WILD_ROSE",
+     "n": 4
+    },
+    {
+     "crop": "VEILSHROOM",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "VEILSHROOM",
+     "B": "WILD_ROSE"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "THUNDERLING",
+   "label": "Thunderling",
+   "tier": "epic",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 16,
+   "price": 800000,
+   "copper": 400,
+   "needs": [
+    {
+     "crop": "SOGGYBUD",
+     "n": 5
+    },
+    {
+     "crop": "NOCTILUME",
+     "n": 3
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD"
+   ],
+   "plot": {
+    "map": [
+     "AAAA",
+     "AAAA",
+     "-BXB",
+     "-BBB"
+    ],
+    "key": {
+     "A": "NOCTILUME",
+     "B": "SOGGYBUD"
+    }
+   },
+   "notes": "Must be discharged while it grows, otherwise it will explode."
+  },
+  {
+   "id": "TIMESTALK",
+   "label": "Timestalk",
+   "tier": "legendary",
+   "soil": [
+    "end stone"
+   ],
+   "water": true,
+   "growthStages": 14,
+   "price": 19000000,
+   "copper": 9500,
+   "needs": [
+    {
+     "crop": "STOPLIGHT_PETAL",
+     "n": 4
+    },
+    {
+     "crop": "CHORUS_FRUIT",
+     "n": 2
+    },
+    {
+     "crop": "SHELLFRUIT",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "IMPROVED_WATER_RETAIN",
+    "IMPROVED_XP_BOOST",
+    "HARVEST_LOSS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "CBC"
+    ],
+    "key": {
+     "A": "CHORUS_FRUIT",
+     "B": "STOPLIGHT_PETAL",
+     "C": "SHELLFRUIT"
+    }
+   },
+   "notes": "Grows in reverse, and spawns a Timestalk Clone of you when harvested"
+  },
+  {
+   "id": "TURTLELLINI",
+   "label": "Turtlellini",
+   "tier": "rare",
+   "soil": [
+    "farmland"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 240000,
+   "copper": 120,
+   "needs": [
+    {
+     "crop": "SOGGYBUD",
+     "n": 4
+    },
+    {
+     "crop": "CHOCONUT",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "WATER_RETAIN",
+    "IMMUNITY"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "ABA"
+    ],
+    "key": {
+     "A": "CHOCONUT",
+     "B": "SOGGYBUD"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "VEILSHROOM",
+   "label": "Veilshroom",
+   "tier": "common",
+   "soil": [
+    "mycelium"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 10000,
+   "copper": 5,
+   "needs": [
+    {
+     "crop": "RED_MUSHROOM",
+     "n": 1
+    },
+    {
+     "crop": "BROWN_MUSHROOM",
+     "n": 1
+    }
+   ],
+   "buffs": [
+    "IMPROVED_HARVEST_BOOST",
+    "WATER_DRAIN"
+   ],
+   "plot": {
+    "map": [
+     "-A",
+     "BX"
+    ],
+    "key": {
+     "A": "RED_MUSHROOM",
+     "B": "BROWN_MUSHROOM"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "WITHERBLOOM",
+   "label": "Witherbloom",
+   "tier": "common",
+   "soil": [
+    "soul sand"
+   ],
+   "water": false,
+   "growthStages": 0,
+   "price": 40000,
+   "copper": 20,
+   "needs": [
+    {
+     "crop": "DEAD_PLANT",
+     "n": 4
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD"
+   ],
+   "plot": {
+    "map": [
+     "-A-",
+     "AXA",
+     "-A-"
+    ],
+    "key": {
+     "A": "DEAD_PLANT"
+    }
+   },
+   "notes": null
+  },
+  {
+   "id": "ZOMBUD",
+   "label": "Zombud",
+   "tier": "epic",
+   "soil": [
+    "soul sand"
+   ],
+   "water": false,
+   "growthStages": 16,
+   "price": 1000000,
+   "copper": 500,
+   "needs": [
+    {
+     "crop": "DEAD_PLANT",
+     "n": 4
+    },
+    {
+     "crop": "CINDERSHADE",
+     "n": 2
+    },
+    {
+     "crop": "FLESHTRAP",
+     "n": 2
+    }
+   ],
+   "buffs": [
+    "EFFECT_SPREAD",
+    "BONUS_DROPS"
+   ],
+   "plot": {
+    "map": [
+     "ABA",
+     "BXB",
+     "CBC"
+    ],
+    "key": {
+     "A": "CINDERSHADE",
+     "B": "DEAD_PLANT",
+     "C": "FLESHTRAP"
+    }
+   },
+   "notes": "Converts nearby Dead Plants into Zombuddies when harvested, which then drop Zombuds"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "skygarden",
+  "version": "${version}",
+  "name": "SkyGarden",
+  "description": "Greenhouse mutation planner for Hypixel SkyBlock: reads your Garden's greenhouses, solves crop layouts for the mutations you want, shows where to plant, and tracks growth and harvest.",
+  "authors": ["rippanda12"],
+  "contributors": ["SkyShards-Solver (greenhouse solver, AGPL-3.0)"],
+  "license": "AGPL-3.0-only",
+  "icon": "assets/skygarden/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.rippanda12.skygarden.SkyGarden"],
+    "emi": ["dev.rippanda12.skygarden.emi.SkyGardenEmi"],
+    "modmenu": ["dev.rippanda12.skygarden.ModMenuEntry"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft}",
+    "fabric-api": "*",
+    "ortools": ">=9.15.6755"
+  },
+  "suggests": {
+    "emi": "*",
+    "modmenu": "*"
+  }
+}
